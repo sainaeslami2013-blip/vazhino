@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#a98cff">
+<title>واژینو | دنیای فارسی هشتم</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap');
+:root{--lav:#a98cff;--lav2:#d9caff;--pink:#ffb8d4;--pink2:#ffe0ed;--neon:#ed72ff;--ink:#34294e;--muted:#827794;--paper:#fff;--bg:#faf7ff;--line:#eee6fb;--good:#239b75;--bad:#d75a85;--shadow:0 14px 38px #8b6cc51a}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 8% 8%,#f8e8ff 0,transparent 24%),radial-gradient(circle at 92% 25%,#ffeaf3 0,transparent 22%),var(--bg);color:var(--ink);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.85}
+button{font:inherit;cursor:pointer;border:0}.wrap{max-width:1160px;margin:auto;padding:20px}.top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:10px 0 22px}.brand{display:flex;align-items:center;gap:12px}.logo{width:52px;height:52px;border-radius:18px;background:linear-gradient(135deg,var(--lav),var(--neon),var(--pink));display:grid;place-items:center;color:#fff;font-size:26px;box-shadow:0 8px 22px #bb8bff55}.brand h1{font-size:25px;margin:0;font-weight:900;letter-spacing:-1px}.brand small{display:block;color:var(--muted);font-size:12px;margin-top:-4px}.top-pill{background:#fff;border:1px solid var(--line);padding:8px 14px;border-radius:99px;color:#8065ba;font-size:12px;font-weight:700}
+.hero{position:relative;overflow:hidden;border-radius:30px;padding:34px;background:linear-gradient(115deg,#eee6ff 0%,#fff0f7 55%,#fff 100%);border:1px solid #eee2ff;box-shadow:var(--shadow);display:grid;grid-template-columns:1.5fr .8fr;gap:20px;align-items:center}.eyebrow{color:#9a70d6;font-size:12px;font-weight:800;letter-spacing:.3px}.hero h2{font-size:clamp(27px,4vw,43px);line-height:1.35;margin:8px 0 10px;font-weight:900}.hero p{color:#766b87;margin:0 0 20px;max-width:620px}.hero-art{min-height:180px;display:grid;place-items:center;position:relative}.book{width:145px;height:168px;border-radius:12px 20px 20px 12px;background:linear-gradient(145deg,#b69aff,#8e6be2);box-shadow:12px 13px 0 #e9dfff,0 20px 40px #8b6cc544;transform:rotate(7deg);display:grid;place-items:center;color:#fff;font-size:38px;border-right:8px solid #8060d0}.spark{position:absolute;color:#e56bdf;font-size:24px;animation:twinkle 2.5s infinite ease-in-out}.s1{top:10px;right:15%}.s2{bottom:12px;left:15%;animation-delay:.8s}.s3{top:25%;left:12%;animation-delay:1.3s}@keyframes twinkle{50%{transform:scale(.7) rotate(25deg);opacity:.45}}
+.btn{padding:11px 20px;border-radius:14px;font-weight:800;transition:.2s;background:linear-gradient(110deg,#a98cff,#e47de9);color:white;box-shadow:0 7px 18px #b28be755}.btn:hover{transform:translateY(-2px);filter:saturate(1.12)}.btn.secondary{background:#fff;color:#886bc3;border:1px solid #e8dcff;box-shadow:none}.btn.soft{background:#ffe4f0;color:#a24e85;box-shadow:none}.stats{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.stat{background:#ffffffb8;border:1px solid #fff;padding:9px 13px;border-radius:14px;font-size:12px;color:#76658f}.stat b{color:#6f50ae;font-size:15px;margin-left:4px}
+nav{display:flex;gap:8px;flex-wrap:wrap;margin:22px 0}.tab{padding:10px 17px;border-radius:13px;background:#fff;border:1px solid var(--line);color:#77678e;font-weight:700}.tab.active{background:#8f72d9;color:#fff;border-color:#8f72d9;box-shadow:0 7px 18px #a98cff44}
+.section{display:none}.section.active{display:block}.section-head{display:flex;align-items:end;justify-content:space-between;gap:12px;margin:24px 0 15px}.section-head h2{margin:0;font-size:23px}.section-head p{margin:2px 0 0;color:var(--muted);font-size:13px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:19px;box-shadow:var(--shadow)}.card h3{margin:7px 0 5px;font-size:17px}.card p{margin:0;color:var(--muted);font-size:13px}.iconbox{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,#f0eaff,#ffeaf3);display:grid;place-items:center;font-size:20px;color:#936fd2}.card .mini{margin-top:14px;color:#9a7bc9;font-size:11px;font-weight:700}
+.callout{background:linear-gradient(110deg,#f3edff,#fff0f7);border:1px solid #eee2ff;border-radius:18px;padding:16px 18px;color:#6e5b8e;margin:16px 0;font-size:13px}
+.example{border-right:4px solid var(--pink);background:#fff8fc;padding:13px 16px;border-radius:12px;margin:12px 0;color:#685873}.example strong{color:#a05c9b}
+.quiz-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.quiz-card{position:relative;overflow:hidden}.quiz-card:before{content:"";position:absolute;width:110px;height:110px;border-radius:50%;background:#f3eaff;left:-35px;top:-38px}.quiz-card.easy{border-top:4px solid #75cdb0}.quiz-card.mid{border-top:4px solid #f3bd73}.quiz-card.hard{border-top:4px solid #e58cb9}.quiz-card>*{position:relative}.level{font-size:11px;font-weight:900;padding:4px 10px;border-radius:99px;background:#f4efff;color:#8769bd}.quiz-card h3{font-size:20px;margin:12px 0 2px}.quiz-card .count{font-size:12px;color:var(--muted)}
+.quizbox{max-width:850px;margin:10px auto}.quiztop{display:flex;justify-content:space-between;align-items:center;gap:10px}.progress{height:8px;background:#f0eafa;border-radius:99px;overflow:hidden;margin:15px 0 22px}.progress span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--lav),var(--neon),var(--pink));transition:.3s}.qnum{font-size:12px;color:#977cc4;font-weight:800}.question{font-size:20px;font-weight:800;margin:10px 0 18px;line-height:1.7}.options{display:grid;gap:10px}.option{width:100%;text-align:right;padding:13px 16px;background:#fff;border:1.5px solid var(--line);border-radius:14px;color:var(--ink);transition:.15s}.option:hover{border-color:#b99aff;background:#fcfaff}.option.selected{border-color:#9c7be5;background:#f5efff}.option.correct{border-color:#70c6a6;background:#effbf6}.option.wrong{border-color:#e69ab7;background:#fff2f7}.feedback{margin-top:15px;padding:15px;border-radius:15px;background:#f7f2ff;border:1px solid #e9ddff;font-size:13px;display:none}.feedback.show{display:block}.feedback.good{background:#effbf6;border-color:#ccefe1}.feedback.bad{background:#fff3f7;border-color:#f5d7e3}.quizactions{display:flex;justify-content:space-between;gap:10px;margin-top:20px}.result{text-align:center;padding:28px}.score{font-size:52px;font-weight:900;color:#936fd2;line-height:1.2}.result h3{font-size:24px;margin:8px}.resultgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:20px 0}.resultgrid div{background:#f8f4ff;border-radius:14px;padding:12px}.resultgrid b{display:block;font-size:20px;color:#8a6ac8}.analysis-list{text-align:right;margin-top:20px}.analysis-item{padding:12px;border-bottom:1px solid var(--line);font-size:13px}.analysis-item b{display:block;margin-bottom:4px}.hidden{display:none!important}.searchbox{width:100%;padding:13px 15px;border:1px solid var(--line);border-radius:14px;background:#fff;color:var(--ink);font:inherit;margin:8px 0 14px}.lesson-tests{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:14px 0}.lesson-tests button{padding:10px;border-radius:12px;background:#f7f1ff;color:#7659b1;border:1px solid #e8dcff;font-weight:700}.word-results{display:grid;gap:9px}.word-entry{padding:12px 14px;border:1px solid var(--line);border-radius:13px;background:#fff8fc}.word-entry b{color:#8a68c7}.poem-step{border:1px solid var(--line);border-radius:15px;padding:14px;margin-top:12px;background:#fffafd}.poem-step h4{margin:0 0 5px;color:#8d6bc8}.small-note{font-size:12px;color:var(--muted)}.verse-analysis{display:grid;gap:8px;margin:12px 0}.verse-analysis .poem-step{background:#fffafd}.verse-analysis .poem-step p{margin:8px 0;line-height:1.9}.verse-analysis summary{cursor:pointer;color:#7659b1}
+footer{text-align:center;color:#a094b1;font-size:11px;padding:35px 10px 20px}
+@media(max-width:760px){.lesson-tests{grid-template-columns:repeat(2,1fr)}.hero{grid-template-columns:1fr;padding:25px}.hero-art{min-height:125px}.book{width:105px;height:120px;font-size:28px}.grid,.quiz-grid{grid-template-columns:1fr}.top{align-items:flex-start}.top-pill{display:none}.resultgrid{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top"><div class="brand"><div class="logo">و</div><div><h1>واژینو</h1><small>دنیای خلاق فارسی هشتم</small></div></div><div class="top-pill">✦ یادگیری، کشف، درخشش ✦</div></header>
+<section class="hero">
+ <div><div class="eyebrow">به دنیای واژه‌ها خوش آمدی ✦</div><h2>فارسی هشتم،<br>این بار با حال‌وهوای تو!</h2><p>از معنی واژه‌ها تا کشف آرایه‌های ادبی؛ یاد بگیر، تمرین کن و با آزمون‌های مرحله‌ای پیشرفتت را بسنج.</p><button class="btn" onclick="showTab('learn')">شروع یادگیری ←</button><div class="stats"><div class="stat"><b>۱۱</b> بخش آموزشی</div><div class="stat"><b>۲۰</b> سؤال برای هر بخش</div><div class="stat"><b>۱۰۰</b> سؤال آزمون جامع</div></div></div>
+ <div class="hero-art"><span class="spark s1">✦</span><span class="spark s2">✧</span><span class="spark s3">✦</span><div class="book">واژینو</div></div>
+</section>
+<nav><button class="tab active" data-tab="home" onclick="showTab('home')">خانه</button><button class="tab" data-tab="learn" onclick="showTab('learn')">آموزش‌ها</button><button class="tab" data-tab="lessons" onclick="showTab('lessons')">درس‌نامه‌ها</button><button class="tab" data-tab="examples" onclick="showTab('examples')">نمونه‌ها</button><button class="tab" data-tab="vocab" onclick="showTab('vocab')">واژه‌نامه</button><button class="tab" data-tab="poems" onclick="showTab('poems')">شعرخوانی</button><button class="tab" data-tab="games" onclick="showTab('games')">بازی‌ها</button><button class="tab" data-tab="progress" onclick="showTab('progress')">پیشرفت من</button><button class="tab" data-tab="tests" onclick="showTab('tests')">آزمون‌ها</button></nav>
+<section id="home" class="section active">
+ <div class="section-head"><div><h2>مسیر یادگیری تو ✨</h2><p>قدم‌به‌قدم جلو برو و مهارت‌های ادبی‌ات را تقویت کن.</p></div></div>
+ <div class="grid">
+  <article class="card"><div class="iconbox">📖</div><h3>واژه و معنی</h3><p>معنی واژه‌ها را از بافت جمله پیدا کن و با هم‌خانواده‌ها و مترادف‌ها آشنا شو.</p><div class="mini">واژگان • املا • مفهوم</div></article>
+  <article class="card"><div class="iconbox">✦</div><h3>آرایه‌های ادبی</h3><p>تشبیه، جان‌بخشی، تضاد، مراعات نظیر و دیگر زیبایی‌های زبان را کشف کن.</p><div class="mini">شناخت • تشخیص • تحلیل</div></article>
+  <article class="card"><div class="iconbox">⌁</div><h3>دستور زبان</h3><p>نقش واژه‌ها و ساخت جمله را با مثال‌های ساده و قابل فهم تمرین کن.</p><div class="mini">اجزای جمله • فعل • گروه اسمی</div></article>
+ </div>
+ <div class="callout">✧ پیشنهاد واژینو: اول آموزش‌ها را مرور کن، بعد از آزمون آسان شروع کن. پس از هر پاسخ، دلیل درستی گزینه و نکته‌ی آموزشی را می‌بینی.</div>
+ <div class="section-head"><div><h2>سه ایستگاه سنجش</h2><p>هر سطح ۲۰ سؤال دارد و در پایان تحلیل پاسخ‌ها نمایش داده می‌شود.</p></div><button class="btn secondary" onclick="showTab('tests')">دیدن آزمون‌ها</button></div>
+ <div class="quiz-grid">
+  <article class="card quiz-card easy"><span class="level">سطح ۱</span><h3>شروع درخشان</h3><div class="count">آسان · ۲۰ سؤال</div><p>برای مرور مفاهیم پایه و سنجش یادگیری اولیه.</p></article>
+  <article class="card quiz-card mid"><span class="level">سطح ۲</span><h3>ذهن واژه‌شناس</h3><div class="count">متوسط · ۲۰ سؤال</div><p>برای پیوند دادن چند نکته و فهم دقیق‌تر متن.</p></article>
+  <article class="card quiz-card hard"><span class="level">سطح ۳</span><h3>استاد واژه‌ها</h3><div class="count">سخت · ۲۰ سؤال</div><p>برای تحلیل، استدلال و تشخیص نکته‌های ظریف.</p></article>
+ </div>
+</section>
+<section id="learn" class="section">
+ <div class="section-head"><div><h2>کارگاه‌های یادگیری</h2><p>خلاصه‌های آموزشی و مثال‌های تازه برای فارسی هشتم.</p></div></div>
+ <div class="grid">
+  <article class="card"><div class="iconbox">✧</div><h3>تشبیه</h3><p>مانند کردن چیزی به چیز دیگر بر پایه‌ی یک ویژگی مشترک.</p><div class="example"><strong>مثال:</strong> «صدایش مانند باران آرام بود.»<br>صدای او به باران از نظر آرامش مانند شده است.</div></article>
+  <article class="card"><div class="iconbox">✦</div><h3>تشخیص (جان‌بخشی)</h3><p>نسبت دادن رفتار یا ویژگی انسان به اشیا، جانوران یا پدیده‌ها.</p><div class="example"><strong>مثال:</strong> «باد در گوش درختان راز گفت.»<br>راز گفتن، رفتار انسانی است.</div></article>
+  <article class="card"><div class="iconbox">◇</div><h3>تضاد</h3><p>آوردن دو واژه با معنی مخالف در یک عبارت.</p><div class="example"><strong>مثال:</strong> «از دل تاریکی، روشنایی پیدا شد.»<br>تاریکی و روشنایی متضادند.</div></article>
+  <article class="card"><div class="iconbox">⌁</div><h3>مراعات نظیر</h3><p>آوردن واژه‌هایی از یک مجموعه‌ی معنایی در کنار هم.</p><div class="example"><strong>مثال:</strong> «ابر و باران و رود، قصه‌ی دریا را گفتند.»<br>ابر، باران، رود و دریا هم‌خانواده‌ی معنایی‌اند.</div></article>
+  <article class="card"><div class="iconbox">آ</div><h3>واج‌آرایی</h3><p>تکرار یک صدا برای ایجاد آهنگ و موسیقی در سخن.</p><div class="example"><strong>مثال:</strong> «سروِ سبزِ سحر، سایه گسترد.»<br>تکرار صدای «س» آهنگ ایجاد کرده است.</div></article>
+  <article class="card"><div class="iconbox">☰</div><h3>قلمروهای متن</h3><p>متن را از سه زاویه بررسی کن: زبانی، ادبی و فکری.</p><div class="example"><strong>زبانی:</strong> واژه و دستور<br><strong>ادبی:</strong> آرایه و زیبایی<br><strong>فکری:</strong> پیام و مفهوم</div></article>
+ </div>
+ <div class="callout">نکته: مثال‌های این بخش برای آموزش، تازه‌نویسی شده‌اند. برای پاسخ‌گویی به پرسش‌های کتاب، همیشه متن درس و توضیحات دبیرت را هم ملاک قرار بده.</div>
+</section>
+
+<section id="lessons" class="section">
+ <div class="section-head"><div><h2>درس‌نامه‌های ستایش تا درس دهم ✦</h2><p>فهرست دقیق مطابق چاپ سیزدهم ۱۴۰۵؛ هر درس را باز کن و بخش‌های آموزشی را مرور کن.</p></div></div>
+ <div class="callout">مبنای ترتیب و عنوان‌ها کتاب فارسی هشتم ۱۴۰۵ است. بخش «درس آزاد» به دلیل تفاوت محتوای بومی کلاس‌ها، جای تکمیل متن منتخب دانش‌آموز و دبیر را دارد. تحلیل آرایه و شمارش جمله باید با متن دقیق هر بند تطبیق داده شود.</div>
+ <div id="lessonCards" class="grid"></div><div id="lessonDetail" class="card hidden" style="margin-top:16px"></div>
+</section>
+<section id="examples" class="section">
+ <div class="section-head"><div><h2>نمونه‌خوانی و کشف نکته‌ها</h2><p>با الهام از تصویرهایی که فرستادی؛ نمونه‌ها با بیان و جمله‌بندی آموزشی تازه تنظیم شده‌اند.</p></div></div>
+ <article class="card"><span class="level">نمونه‌ی شعر</span><h3>نگاه به ستایش و آفرینش</h3><p>در شعر ستایش، شاعر با یاد خداوند و اشاره به آفرینش جهان، از بزرگی و بخشندگی سخن می‌گوید.</p><div class="example"><strong>نمونه‌ی کوتاه از تصویر ارسالی:</strong> «به نام خداوند جان‌آفرین»<br><strong>برداشت:</strong> آغاز سخن با نام خداوند و ستایش آفریننده‌ی جان.</div><p>هنگام بررسی چنین بیتی، به واژه‌های کلیدی، لحن ستایش‌آمیز و پیام کلی توجه کن.</p></article>
+ <article class="card" style="margin-top:14px"><span class="level">نمونه‌ی نثر و گفت‌وگو</span><h3>از متن داستانی چه می‌فهمیم؟</h3><p>در نمونه‌ی داستانی تصویرها، گفت‌وگو میان شخصیت‌ها باعث پیش رفتن ماجرا و روشن شدن ویژگی‌های آن‌ها می‌شود.</p><div class="example"><strong>تمرین:</strong> اگر شخصیتی در پاسخ به پرسش دوستش، با مهربانی و فروتنی جواب بدهد، این گفت‌وگو چه چیزی را درباره‌ی او نشان می‌دهد؟<br><strong>تحلیل:</strong> برای پاسخ، به واژه‌های انتخاب‌شده و لحن شخصیت توجه می‌کنیم؛ این کار بخشی از قلمرو فکری و زبانی است.</div></article>
+ <article class="card" style="margin-top:14px"><span class="level">پرسش تحلیلی</span><h3>چگونه به پرسش ادبی پاسخ دهیم؟</h3><p>ابتدا واژه یا عبارت مهم را مشخص کن؛ سپس مفهوم آن را در جمله بررسی کن و در پایان، دلیل انتخابت را بنویس.</p><div class="example"><strong>مثال:</strong> در عبارت «خورشید لبخند زد»، چه آرایه‌ای دیده می‌شود؟<br><strong>پاسخ:</strong> تشخیص؛ زیرا لبخند زدن به خورشید نسبت داده شده است.</div></article>
+</section>
+<section id="tests" class="section">
+ <div class="section-head"><div><h2>آزمون‌های واژینو</h2><p>هر آزمون ۲۰ سؤال چهارگزینه‌ای دارد؛ بعد از هر پاسخ، تحلیل آموزشی را می‌بینی.</p></div></div>
+ <div class="quiz-grid">
+  <article class="card quiz-card easy"><span class="level">آسان</span><h3>شروع درخشان</h3><div class="count">۲۰ سؤال · مفاهیم پایه</div><p>برای شروع و مرور نکته‌های اصلی.</p><button class="btn" onclick="startQuiz('easy')">شروع آزمون</button></article>
+  <article class="card quiz-card mid"><span class="level">متوسط</span><h3>ذهن واژه‌شناس</h3><div class="count">۲۰ سؤال · مفهومی و کاربردی</div><p>برای سنجش درک و ارتباط نکته‌ها.</p><button class="btn" onclick="startQuiz('mid')">شروع آزمون</button></article>
+  <article class="card quiz-card hard"><span class="level">سخت</span><h3>استاد واژه‌ها</h3><div class="count">۲۰ سؤال · تحلیلی و چالشی</div><p>برای محک زدن مهارت تحلیل متن.</p><button class="btn" onclick="startQuiz('hard')">شروع آزمون</button></article>
+ </div>
+ <div class="card" style="margin-top:16px"><h3>آزمون اختصاصی درس‌ها</h3><p>از ستایش تا پایان درس ۱۰؛ برای هر بخش آزمون ۲۰ پرسشی و در پایان آزمون جامع ۱۰۰ پرسشی در نظر گرفته شده است.</p><div class="lesson-tests" id="lessonTests"></div><button class="btn" onclick="startMegaQuiz()">شروع آزمون جامع ۱۰۰ سؤالی</button></div>
+ <div id="quizArea" class="quizbox hidden"></div>
+</section>
+<section id="vocab" class="section">
+ <div class="section-head"><div><h2>واژه‌نامه‌ی هوشمند ✦</h2><p>جست‌وجوی واژه، معنی ساده، مترادف و کاربرد آموزشی.</p></div></div>
+ <div class="card"><input id="wordSearch" class="searchbox" placeholder="واژه‌ای بنویس؛ مثلاً آفرینش، آزادگی، نیک‌بختی..." oninput="searchWords()"><div id="wordResults" class="word-results"></div></div>
+ <div class="callout">این نسخه، واژه‌نامه‌ی آغازین و قابل گسترش دارد. برای کامل‌کردن همه‌ی واژه‌های متن کتاب با همان چاپ، لازم است فایل PDF کتاب هم بررسی شود.</div>
+</section>
+<section id="poems" class="section">
+ <div class="section-head"><div><h2>کارگاه شعر و معنی بیت‌به‌بیت</h2><p>معنی، مفهوم و نکته‌های ادبی را مرحله‌به‌مرحله بررسی کن.</p></div></div>
+ <div class="card"><label for="poemSelect">انتخاب بخش</label><select id="poemSelect" class="searchbox" onchange="renderPoem()"><option value="0">ستایش: به نام خدایی که جان آفرید</option><option value="1">درس ۱: پیش از اینها</option><option value="2">درس ۲: خوب جهان را ببین! / صورتگر ماهر</option><option value="3">درس ۳: ارمغان ایران</option><option value="4">درس ۴: سفر شکفتن</option><option value="5">درس ۶: راه نیک‌بختی</option><option value="6">درس ۷: آداب نیکان</option><option value="7">درس ۸: آزادگی</option><option value="8">درس ۹: نوجوان باهوش / آشپززادهٔ وزیر / گریهٔ امیر</option><option value="9">درس ۱۰: قلم سحرآمیز / دو نامه</option></select><div id="poemContent"></div></div>
+ <div class="callout">برای رعایت حق نشر، به‌جای بازنشر کامل شعرها، راهنمای معنی و تحلیل مستقل ارائه شده است. متن دقیق بیت‌ها را می‌توانی از کتاب خودت بخوانی و اینجا تحلیلش کنی.</div>
+</section>
+<section id="games" class="section">
+ <div class="section-head"><div><h2>بازی‌های ادبی و چالش روزانه</h2><p>یادگیری با بازی‌های کوتاه و امتیازهای کوچک.</p></div></div>
+ <div class="grid"><article class="card"><span class="level">بازی ۱</span><h3>شکارچی مترادف</h3><p id="gamePrompt">هم‌معنی «آفریننده» کدام است؟</p><div id="gameOptions" class="options"></div><div id="gameFeedback" class="feedback"></div><button class="btn secondary" onclick="nextGame()">سؤال بعدی</button></article>
+ <article class="card"><span class="level">چالش روزانه</span><h3>یک دقیقه فکر ادبی</h3><p>در عبارت «صبح به پنجره لبخند زد» چه آرایه‌ای دیده می‌شود؟</p><button class="btn" onclick="dailyAnswer()">نمایش پاسخ و تحلیل</button><div id="dailyFeedback" class="feedback"></div></article>
+ <article class="card"><span class="level">بازی ۳</span><h3>سه قلمرو</h3><p>هر نکته را در قلمرو درست قرار بده: معنی واژه، آرایه، پیام متن.</p><div class="example">زبانی: معنی واژه<br>ادبی: آرایه<br>فکری: پیام و مفهوم</div><button class="btn secondary" onclick="showTab('learn')">مرور آموزش‌ها</button></article></div>
+</section>
+<section id="progress" class="section">
+ <div class="section-head"><div><h2>دفترچه‌ی اشتباهات و تحلیل پیشرفت</h2><p>پاسخ‌های نادرست آزمون‌ها در این مرورگر ذخیره می‌شوند.</p></div><button class="btn secondary" onclick="clearMistakes()">پاک‌کردن دفترچه</button></div>
+ <div class="grid"><article class="card"><h3>آزمون‌های انجام‌شده</h3><div class="score" id="attemptCount">۰</div></article><article class="card"><h3>میانگین درصد</h3><div class="score" id="averageScore">۰٪</div></article><article class="card"><h3>نکته‌های نیازمند مرور</h3><div class="score" id="mistakeCount">۰</div></article></div>
+ <div class="card" style="margin-top:15px"><h3>دفترچه‌ی اشتباهات</h3><div id="mistakeList" class="analysis-list">هنوز اشتباهی ثبت نشده؛ بعد از اولین آزمون این بخش به‌روزرسانی می‌شود.</div></div>
+</section>
+<footer>واژینو ✦ تجربه‌ای تازه برای کشف زیبایی‌های زبان فارسی · پایه هشتم</footer>
+</div>
+<script>
+const Q={
+easy:[
+["کدام گزینه معنی «آفریننده» را بهتر می‌رساند؟",["سازنده","بیننده","شنونده","نویسنده"],0,"«آفریننده» کسی است که چیزی را پدید می‌آورد؛ پس «سازنده» نزدیک‌ترین معنی است."],
+["در عبارت «باد با شاخه‌ها نجوا کرد» کدام آرایه دیده می‌شود؟",["تضاد","تشخیص","اغراق","تکرار"],1,"نجوا کردن رفتار انسان است که به باد نسبت داده شده؛ پس تشخیص یا جان‌بخشی داریم."],
+["کدام دو واژه با هم متضادند؟",["خرد و دانایی","شب و تاریکی","آغاز و پایان","گل و باغ"],2,"آغاز و پایان دو مفهوم مخالف‌اند."],
+["در عبارت «چهره‌اش مانند ماه روشن بود» نشانه‌ی تشبیه کدام است؟",["مانند","روشن","چهره","بود"],0,"واژه‌ی «مانند» ادات تشبیه است و دو چیز را به هم پیوند می‌دهد."],
+["کدام گزینه نمونه‌ی مراعات نظیر است؟",["ابر، باران، رود","روز و شب","تلخ و شیرین","آرام و شتابان"],0,"ابر، باران و رود به حوزه‌ی طبیعت و آب مربوط‌اند."],
+["در جمله‌ی «دانش‌آموز کتاب را خواند»، فعل کدام است؟",["دانش‌آموز","کتاب","را","خواند"],3,"«خواند» انجام کار را نشان می‌دهد و فعل جمله است."],
+["کدام واژه از نظر معنی به «مهربان» نزدیک‌تر است؟",["باگذشت","خشمگین","شتابان","خاموش"],0,"«باگذشت» به فردی اشاره دارد که با دیگران مدارا می‌کند."],
+["در عبارت «سروِ سبزِ سحر» کدام صدا بیشتر تکرار شده است؟",["ب","س","ر","م"],1,"صدای «س» چند بار تکرار شده و نمونه‌ای از واج‌آرایی ساخته است."],
+["پیام اصلی یک متن بیشتر به کدام قلمرو مربوط است؟",["زبانی","فکری","املایی","دستوری"],1,"قلمرو فکری به مفهوم، پیام و اندیشه‌ی متن می‌پردازد."],
+["کدام گزینه یک جمله‌ی کامل است؟",["در کنار پنجره","کتاب آبی و زیبا","پرنده پرواز کرد.","پس از باران"],2,"این عبارت نهاد و گزاره دارد و پیام کاملی را منتقل می‌کند."],
+["«گل خندید» چه آرایه‌ای دارد؟",["تشبیه","تشخیص","تضاد","کنایه"],1,"خندیدن ویژگی انسان است و به گل نسبت داده شده است."],
+["کدام واژه درست نوشته شده است؟",["مسعولیت","مسئولیت","مسولیت","مصعولیت"],1,"شکل درست نوشتاری این واژه «مسئولیت» است."],
+["در گروه «کتابِ مفید»، هسته کدام واژه است؟",["کتاب","مفید","هر دو","هیچ‌کدام"],0,"«کتاب» هسته‌ی گروه اسمی است و «مفید» آن را توضیح می‌دهد."],
+["کدام مورد به قلمرو زبانی مربوط است؟",["پیام دوستی","نقش دستوری واژه","احساس شاعر","هدف نویسنده"],1,"قلمرو زبانی واژه، املا، معنی و دستور زبان را بررسی می‌کند."],
+["در عبارت «از شادی در پوست خود نمی‌گنجید» چه مفهومی می‌رساند؟",["بسیار خوشحال بود","بسیار خسته بود","ترسیده بود","عصبانی بود"],0,"این عبارت کنایه از شادی بسیار زیاد است."],
+["کدام گزینه فعل زمان گذشته دارد؟",["می‌نویسد","خواهد نوشت","نوشت","بنویس"],2,"«نوشت» انجام کار در زمان گذشته را نشان می‌دهد."],
+["کدام واژه با «دانش» هم‌خانواده است؟",["دانشمند","دندان","دانه","دریا"],0,"«دانشمند» از خانواده‌ی واژه‌ی دانش است و ریشه‌ی مشترک دارد."],
+["کدام گزینه لحن ستایش دارد؟",["چه روز سردی!","ای آفریننده‌ی مهربان، سپاسگزارم.","کاش باران ببارد.","در را ببند."],1,"در این جمله با سپاس و خطاب به آفریننده، لحن ستایش دیده می‌شود."],
+["در عبارت «دریا و موج و ساحل» رابطه‌ی واژه‌ها چیست؟",["تضاد","مراعات نظیر","تشبیه","کنایه"],1,"هر سه واژه به یک حوزه‌ی معنایی، یعنی دریا، مربوط‌اند."],
+["هدف از خواندن دوباره‌ی یک متن ادبی چیست؟",["فقط تندخوانی","فهم دقیق‌تر واژه‌ها و مفهوم","حفظ تعداد سطرها","نادیده گرفتن نشانه‌ها"],1,"بازخوانی کمک می‌کند معنی، لحن و ارتباط بخش‌های متن بهتر فهمیده شود."]
+],
+mid:[
+["در «ابر گریست و باغ خندید» کدام آرایه‌ها برجسته‌اند؟",["تشخیص در هر دو بخش","فقط تضاد","فقط تشبیه","واج‌آرایی"],0,"گریستن به ابر و خندیدن به باغ نسبت داده شده؛ هر دو جان‌بخشی‌اند."],
+["کدام گزینه نمونه‌ی تضاد همراه با مفهوم روشن است؟",["شب و روز","گل و باغ","ابر و باران","قلم و دفتر"],0,"شب و روز دو مفهوم مخالف‌اند و تضاد می‌سازند."],
+["در جمله‌ی «دانش‌آموزِ کوشا پاسخ را نوشت»، مفعول کدام است؟",["دانش‌آموز","کوشا","پاسخ","نوشت"],2,"چیزی که عمل نوشتن روی آن انجام شده «پاسخ» است؛ نشانه‌ی «را» نیز مفعول را مشخص می‌کند."],
+["در «دلش دریایی از مهر بود» کدام برداشت درست‌تر است؟",["تشبیه بلیغ و نشان‌دهنده‌ی مهربانی فراوان","تضاد میان دل و دریا","واج‌آرایی","معنی حقیقی دریا"],0,"دل به دریا مانند شده و صفت مهر فراوان را می‌رساند؛ تشبیه بدون ادات آمده است."],
+["کدام مورد بیشتر به قلمرو ادبی مربوط می‌شود؟",["تشخیص آرایه‌ی تشبیه","معنی واژه‌ی دشوار","نقش مفعول","پیام اخلاقی متن"],0,"قلمرو ادبی زیبایی‌ها و آرایه‌های متن را بررسی می‌کند."],
+["در عبارت «لاله و نرگس و یاس در باغ شکفتند» چه آرایه‌ای دیده می‌شود؟",["مراعات نظیر","تضاد","اغراق","کنایه"],0,"نام چند گل از یک مجموعه‌ی معنایی آمده است."],
+["کدام جمله دارای فعل مرکب است؟",["او به خانه رفت.","او تصمیم گرفت.","باران بارید.","پرنده پرید."],1,"«تصمیم گرفت» از اسم و فعل ساخته شده و یک مفهوم فعلی واحد دارد."],
+["در «از خنده روده‌بُر شد» مفهوم عبارت چیست؟",["بسیار خندید","بیمار شد","ترسید","آرام شد"],0,"این ترکیب کنایه از خندیدن بسیار زیاد است."],
+["اگر نویسنده از واژه‌های «سپیده، روشنایی، امید» استفاده کند، چه فضایی محتمل‌تر است؟",["امید و آغاز تازه","اندوه و ناامیدی","خشم و درگیری","سرما و سکوت"],0,"این واژه‌ها معمولاً با شروع، روشنایی و امید ارتباط معنایی دارند."],
+["در «سایه‌ی سرو، سرد و ساکت» کدام ویژگی موسیقایی دیده می‌شود؟",["تکرار صدای س","تضاد","تشبیه","کنایه"],0,"تکرار صدای «س» باعث ایجاد واج‌آرایی شده است."],
+["کدام گزینه نهاد جمله‌ی «در بهار، شکوفه‌ها باغ را زیبا می‌کنند» است؟",["در بهار","شکوفه‌ها","باغ را","زیبا"],1,"نهاد درباره‌ی آن خبر داده می‌شود؛ در این جمله «شکوفه‌ها» انجام‌دهنده‌ی کارند."],
+["در «او کوهی از صبر است» چه مفهومی برجسته است؟",["صبر بسیار زیاد","قد کوتاه","بی‌حوصلگی","ترس"],0,"کوه بودن در اینجا اغراق‌آمیز و تصویری برای نشان دادن صبر فراوان است."],
+["کدام عبارت بیشتر جنبه‌ی کنایی دارد؟",["کتاب را باز کرد","دست از تلاش برنداشت","پنجره را بست","به مدرسه رفت"],1,"«دست از تلاش برنداشت» یعنی همچنان کوشش کرد؛ معنی آن فراتر از معنی ظاهری است."],
+["در بررسی مفهوم یک بیت، کدام کار مناسب‌تر است؟",["توجه به واژه‌ها و ارتباط معنایی آن‌ها","شمردن نقطه‌ها","فقط خواندن واژه‌ی آخر","نادیده گرفتن بافت"],0,"معنی بیت از ارتباط واژه‌ها و بافت کلی آن به دست می‌آید."],
+["کدام گزینه دارای صفت بیانی است؟",["درخت بلند","درخت و گل","درخت رویید","درخت را دیدم"],0,"«بلند» ویژگی درخت را بیان می‌کند و صفت است."],
+["کدام جمله از نظر مفهوم، علت و نتیجه را نشان می‌دهد؟",["چون باران بارید، زمین خیس شد.","زمین و آسمان","چه منظره‌ی زیبایی!","آهسته راه برو."],0,"باریدن باران علت و خیس شدن زمین نتیجه‌ی آن است."],
+["در عبارت «چراغ دانایی راه را روشن کرد» کدام برداشت مناسب‌تر است؟",["دانایی سبب شناخت و هدایت می‌شود","چراغی واقعی در خیابان روشن شد","راه تاریک‌تر شد","دانایی به معنی خاموشی است"],0,"چراغ دانایی تصویری برای آگاهی است که راه درست را نشان می‌دهد."],
+["کدام گزینه از نظر نگارشی درست‌تر است؟",["او گفت: «امروز می‌آیم.»","او گفت امروز می‌آیم؟","او گفت؛ امروز می‌آیم!؟","او گفت، «امروز می‌آیم»؟"],0,"برای نقل مستقیم سخن از دونقطه و گیومه استفاده می‌شود و جمله با نقطه پایان می‌یابد."],
+["در جمله‌ی «پرندگان بر شاخه‌ها آواز می‌خواندند» زمان فعل چیست؟",["گذشته‌ی استمراری","حال ساده","آینده","امر"],0,"«می‌خواندند» انجام کاری را در گذشته و به‌صورت ادامه‌دار نشان می‌دهد."],
+["برای تحلیل یک شخصیت در متن داستانی، کدام شاهد معتبرتر است؟",["رفتار و گفت‌وگوی او در متن","ظاهر جلد کتاب","تعداد صفحه‌ها","نام نویسنده به‌تنهایی"],0,"ویژگی شخصیت را باید از رفتار، گفتار و واکنش‌های او در خود متن نتیجه گرفت."]
+],
+hard:[
+["در «صبح از پشت کوه خندید و دشت بیدار شد» دقیق‌ترین تحلیل کدام است؟",["تشخیص در «خندید» و «بیدار شد» با فضاسازی آغاز روز","فقط تضاد","واج‌آرایی بدون جان‌بخشی","کنایه از خوابیدن نویسنده"],0,"خندیدن به صبح و بیدار شدن به دشت نسبت داده شده؛ هر دو جان‌بخشی‌اند و فضای آغاز روز می‌سازند."],
+["در عبارت «دلِ روشنش چراغ راه دیگران بود» کدام تحلیل مناسب‌تر است؟",["استعاره/تصویر چراغ برای هدایت و نیک‌اندیشی","تضاد روشن و راه","مراعات نظیر","معنی کاملاً حقیقی"],0,"چراغ به‌صورت تصویری برای راهنمایی و اثرگذاری مثبت به کار رفته است."],
+["در جمله‌ی «دانش‌آموزی که پاسخ را با دقت نوشته بود، برگه را تحویل داد» کدام بخش وابسته‌ی جمله است؟",["که پاسخ را با دقت نوشته بود","دانش‌آموزی","برگه را","تحویل داد"],0,"بخش «که...» جمله‌واره‌ای وابسته است که درباره‌ی دانش‌آموز توضیح می‌دهد."],
+["کدام گزینه میان آرایه و دلیل آن تطابق درست دارد؟",["«ماه خندید» ـ تشخیص؛ خندیدن ویژگی انسان است","«شب و روز» ـ تشبیه؛ شب مانند روز است","«گل و باغ» ـ تضاد؛ دو واژه مخالف‌اند","«مانند شیر» ـ واج‌آرایی؛ صدا تکرار شده"],0,"در «ماه خندید» رفتار انسانی به ماه نسبت داده شده است."],
+["در یک متن، واژه‌های «تاج، تخت، فرمانروا، کاخ» بیشتر چه رابطه‌ای دارند؟",["مراعات نظیر","تضاد","هم‌آوایی","ترادف"],0,"این واژه‌ها به حوزه‌ی پادشاهی و فرمانروایی مربوط‌اند."],
+["اگر راوی ابتدا شخصیتی را مهربان معرفی کند اما رفتار او در داستان خلاف آن باشد، برای تحلیل چه باید کرد؟",["به شواهد رفتاری متن توجه کرد و معرفی راوی را سنجید","فقط معرفی آغاز داستان را پذیرفت","بدون شاهد نتیجه گرفت","گفت‌وگوها را کنار گذاشت"],0,"تحلیل معتبر باید بر شواهد متن تکیه کند و گفته‌ها را با رفتار شخصیت بسنجد."],
+["در «آن‌قدر دوید که باد به گردش نمی‌رسید» کدام آرایه برجسته‌تر است؟",["اغراق","تضاد","مراعات نظیر","واج‌آرایی"],0,"نرسیدن باد به گرد او بزرگ‌نمایی سرعت دویدن است."],
+["کدام گزینه بهترین نمونه‌ی تفاوت قلمرو زبانی و فکری را نشان می‌دهد؟",["معنی واژه در برابر پیام متن","آرایه در برابر وزن شعر","قافیه در برابر واج‌آرایی","تشبیه در برابر استعاره"],0,"معنی و کاربرد واژه در قلمرو زبانی و پیام کلی در قلمرو فکری بررسی می‌شود."],
+["در عبارت «دست روزگار، برگ‌های جوانی را ورق زد» کدام تحلیل دقیق‌تر است؟",["روزگار انسان‌وار تصویر شده و برگ‌ها می‌توانند نماد گذر عمر باشند","فقط معنی حقیقی ورق زدن کتاب است","تضاد میان دست و برگ","مراعات نظیر میان جوانی و روزگار"],0,"«دست روزگار» تصویری ادبی و انسان‌وار است؛ برگ‌های جوانی نیز می‌توانند گذر زمان را تداعی کنند."],
+["در «سروِ سرافرازِ سبز، سر به آسمان سایید» کدام صدا تکرار شده و چه اثری دارد؟",["س؛ ایجاد موسیقی و پیوستگی آوایی","م؛ ایجاد تضاد","ر؛ ساخت تشبیه","ب؛ ایجاد کنایه"],0,"تکرار واج «س» موسیقی درونی عبارت را تقویت می‌کند."],
+["کدام گزینه تحلیل درست‌تری از کنایه‌ی «آستین همت بالا زد» است؟",["برای انجام کاری با جدیت آماده شد","لباس خود را عوض کرد","از کاری پشیمان شد","به خواب رفت"],0,"این کنایه به معنی آماده شدن برای تلاش و اقدام است."],
+["در جمله‌ی «اگرچه راه دشوار بود، مسافران به مقصد رسیدند» رابطه‌ی دو بخش چیست؟",["تضاد انتظاری؛ دشواری مانع رسیدن نشد","ترادف","توضیح یک اسم","تکرار فعل"],0,"«اگرچه» نشان می‌دهد با وجود مانع، نتیجه‌ی مورد انتظارِ دشواری رخ نداده است."],
+["کدام روش برای تشخیص پیام اصلی شعر از همه معتبرتر است؟",["بررسی ارتباط بیت‌ها و واژه‌های کلیدی در کل شعر","تکیه بر یک واژه‌ی جداافتاده","حدس زدن از عنوان به‌تنهایی","توجه فقط به قافیه"],0,"پیام اصلی از پیوند اجزای شعر و تکرار مضمون‌ها به دست می‌آید."],
+["در «بهار آمد و زمین خنده‌پوش شد» کدام تحلیل درست است؟",["جان‌بخشی و تصویرسازی برای نشان دادن شادابی طبیعت","تضاد میان بهار و زمین","کنایه از پایان زندگی","واج‌آرایی تنها"],0,"خنده‌پوش شدن به زمین نسبت انسانی می‌دهد و شادابی بهار را تصویر می‌کند."],
+["کدام گزینه از نظر استدلال ادبی ضعیف‌تر است؟",["این عبارت تشبیه است چون زیباست.","این عبارت تشخیص است چون رفتار انسانی به باد نسبت داده شده.","این دو واژه متضادند چون معنی مخالف دارند.","این واژه‌ها مراعات نظیرند چون به یک حوزه مربوط‌اند."],0,"صرف زیبا بودن دلیل تشبیه نیست؛ برای تشخیص آرایه باید نشانه و دلیل مشخص ارائه شود."],
+["در جمله‌ی «کتابی را که دیروز خریدم، به دوستم دادم» مفعول کدام گروه است؟",["کتابی را که دیروز خریدم","دیروز","به دوستم","دادم"],0,"گروه «کتابی را که دیروز خریدم» چیزی است که داده شده و مفعول جمله است."],
+["کدام گزینه هم‌زمان تصویرسازی و مراعات نظیر دارد؟",["ابر بر شانه‌ی کوه نشست و باران به رود پیوست.","روز روشن شد و شب تاریک ماند.","او مانند گل زیبا بود.","از شادی پرواز کرد."],0,"ابر، کوه، باران و رود در یک فضای طبیعی‌اند؛ «نشستن» نیز تصویرسازی ایجاد می‌کند."],
+["اگر واژه‌ای در دو جمله معنی متفاوت داشته باشد، برای تعیین معنی درست چه چیزی مهم‌تر است؟",["بافت و قرینه‌های همان جمله","تعداد حروف واژه","جای واژه در الفبا","شکل ظاهری صفحه"],0,"معنی واژه با توجه به بافت و قرینه‌های اطراف آن مشخص می‌شود."],
+["در تحلیل گفت‌وگوی داستانی، لحن شخصیت بیشتر از چه راهی شناخته می‌شود؟",["انتخاب واژه‌ها، جمله‌ها و واکنش‌ها","اندازه‌ی قلم چاپ","شماره‌ی صفحه","رنگ جلد"],0,"لحن از شیوه‌ی سخن گفتن و واکنش شخصیت‌ها فهمیده می‌شود."],
+["کدام جمع‌بندی درباره‌ی خواندن ادبی دقیق‌تر است؟",["باید معنی واژه، ساخت زبان، آرایه و پیام را در ارتباط با هم دید.","فقط معنی لغت‌ها کافی است.","فقط آرایه‌ها مهم‌اند.","پیام متن مستقل از واژه‌هاست."],0,"خواندن دقیق متن ادبی، نگاه هم‌زمان به زبان، زیبایی و اندیشه را می‌طلبد."]
+]};
+const labels={easy:"آسان · شروع درخشان",mid:"متوسط · ذهن واژه‌شناس",hard:"سخت · استاد واژه‌ها"};
+let current=null,index=0,answers=[],locked=false;
+function showTab(id){document.querySelectorAll('.section').forEach(s=>s.classList.toggle('active',s.id===id));document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('active',b.dataset.tab===id));if(id!=='tests')document.getElementById('quizArea').classList.add('hidden');window.scrollTo({top:0,behavior:'smooth'})}
+function startQuiz(level){current=level;index=0;answers=Array(20).fill(null);locked=false;document.getElementById('quizArea').classList.remove('hidden');renderQuestion();document.getElementById('quizArea').scrollIntoView({behavior:'smooth',block:'start'})}
+function renderQuestion(){let q=Q[current][index],area=document.getElementById('quizArea');area.innerHTML=`<div class="card"><div class="quiztop"><b>${labels[current]}</b><span class="qnum">پرسش ${index+1} از ۲۰</span></div><div class="progress"><span style="width:${(index/20)*100}%"></span></div><div class="question">${q[0]}</div><div class="options">${q[1].map((o,i)=>`<button class="option ${answers[index]===i?'selected':''}" onclick="choose(${i})">${['الف','ب','ج','د'][i]}) ${o}</button>`).join('')}</div><div id="feedback" class="feedback"></div><div class="quizactions"><button class="btn secondary" onclick="prevQ()" ${index===0?'disabled':''}>قبلی</button><button class="btn" id="nextBtn" onclick="nextQ()" ${answers[index]===null?'disabled':''}>${index===19?'دیدن نتیجه':'سؤال بعدی'}</button></div></div>`;if(answers[index]!==null)showFeedback()}
+function choose(i){if(answers[index]!==null)return;answers[index]=i;renderQuestion()}
+function showFeedback(){let q=Q[current][index],fb=document.getElementById('feedback'),ok=answers[index]===q[2];fb.className='feedback show '+(ok?'good':'bad');fb.innerHTML=`<b>${ok?'آفرین! پاسخ درست است ✨':'این بار پاسخ درست نبود.'}</b><br>پاسخ صحیح: <b>${['الف','ب','ج','د'][q[2]]}) ${q[1][q[2]]}</b><br>${q[3]}`}
+function prevQ(){if(index>0){index--;renderQuestion()}}
+function nextQ(){if(answers[index]===null)return;if(index<19){index++;renderQuestion()}else showResult()}
+function showResult(){let qs=Q[current],correct=0;qs.forEach((q,i)=>{if(answers[i]===q[2])correct++});let percent=correct*5,wrong=20-correct;let rows=qs.map((q,i)=>{let ok=answers[i]===q[2];return `<div class="analysis-item"><b>${i+1}. ${ok?'✓ درست':'× نادرست'} — ${q[0]}</b><span>پاسخ شما: ${q[1][answers[i]]} | پاسخ صحیح: ${q[1][q[2]]}</span><br><span>${q[3]}</span></div>`}).join('');let advice=percent>=90?'درخشان! بر مفاهیم این سطح تسلط خیلی خوبی داری.':percent>=70?'خوب پیش رفتی؛ چند نکته را دوباره مرور کن.':percent>=50?'پایه‌ات در حال شکل‌گیری است؛ تحلیل پاسخ‌ها را با دقت بخوان.':'این آزمون نقطه‌ی شروع توست؛ آموزش‌ها را مرور کن و دوباره تلاش کن.';document.getElementById('quizArea').innerHTML=`<div class="card result"><div class="eyebrow">گزارش عملکرد واژینو</div><div class="score">${correct}/۲۰</div><h3>${percent}٪ پاسخ صحیح</h3><p>${advice}</p><div class="resultgrid"><div><b>${correct}</b>پاسخ درست</div><div><b>${wrong}</b>پاسخ نادرست</div><div><b>۲۰</b>تعداد سؤال</div></div><div class="callout">تحلیل کامل: پاسخ درست هر سؤال و دلیل آن در ادامه آمده است. سؤال‌های نادرست را دوباره بخوان و نکته‌ی آموزشی را مرور کن.</div><div class="analysis-list">${rows}</div><div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px"><button class="btn" onclick="startQuiz('${current}')">تکرار آزمون</button><button class="btn secondary" onclick="showTab('tests')">بازگشت به آزمون‌ها</button></div></div>`}
+
+const lessons=["ستایش","درس ۱: پیش از اینها","درس ۲: خوب جهان را ببین! / صورتگر ماهر","درس ۳: ارمغان ایران","درس ۴: سفر شکفتن","درس ۵: درس آزاد ـ ادبیات بومی (۱)","درس ۶: راه نیک‌بختی","درس ۷: آداب نیکان / انسان، فناوری، اخلاق","درس ۸: آزادگی","درس ۹: نوجوان باهوش / آشپززادهٔ وزیر / گریهٔ امیر","درس ۱۰: قلم سحرآمیز / دو نامه"];
+const words=[
+['آفریننده','پدیدآورنده و سازنده','خالق؛ پدیدآور','در ستایش، آفریننده به کسی گفته می‌شود که جهان و جان را پدید آورده است.','ستایش'],
+['آفرینش','پدید آمدن و خلق شدن','خلقت؛ ایجاد','واژه‌ای مرتبط با پدید آمدن جهان و موجودات.','ستایش'],
+['نیک‌بختی','خوشبختی و عاقبت نیک','سعادت؛ خوش‌اقبالی','در عنوان درس ۶، به خوشبختی و راه رسیدن به آن اشاره دارد.','درس ۶'],
+['آزادگی','آزاده بودن؛ بزرگواری و وارستگی','بزرگواری؛ وارستگی','در عنوان درس ۸، مفهوم رهایی از فرومایگی و حفظ بزرگواری را تداعی می‌کند.','درس ۸'],
+['ارمغان','هدیه و پیشکش','ره‌آورد؛ هدیه','در عنوان درس ۳، چیزی ارزشمند که به دیگران پیشکش می‌شود.','درس ۳'],
+['شکفتن','باز شدن گل؛ بالندگی و رشد','رشد؛ بالندگی','در عنوان درس ۴، می‌تواند به رشد و بالندگی انسان اشاره کند.','درس ۴'],
+['آداب','روش‌ها و شیوه‌های پسندیده‌ی رفتار','رفتارها؛ آیین‌ها','در عنوان درس ۷، به شیوه‌های درست رفتار اشاره دارد.','درس ۷'],
+['بومی','وابسته به یک منطقه یا سرزمین','محلی؛ منطقه‌ای','در «ادبیات بومی» به آثار و روایت‌های ادبی یک منطقه گفته می‌شود.','درس ۵'],
+['ماهر','دارای مهارت و توانایی','توانا؛ کارآزموده','در ترکیب «صورتگر ماهر»، به توانایی و مهارت اشاره می‌کند.','درس ۲'],
+['صورتگر','نقاش؛ تصویرآفرین','نگارگر؛ نقاش','کسی که تصویر یا نقش می‌آفریند.','درس ۲'],
+['ارجمند','دارای ارزش و احترام','گرامی؛ ارزشمند','برای توصیف چیزی یا کسی که ارزشمند است به کار می‌رود.','عمومی'],
+['فروغ','روشنایی و درخشندگی','نور؛ روشنایی','در متن ادبی می‌تواند معنای روشنایی واقعی یا معنوی داشته باشد.','عمومی']
+];
+function searchWords(){const q=(document.getElementById('wordSearch').value||'').trim();const out=document.getElementById('wordResults');const found=words.filter(w=>w.join(' ').includes(q));out.innerHTML=found.length?found.map(w=>`<div class="word-entry"><b>${w[0]}</b> <span class="small-note">· ${w[4]}</span><br>${w[1]}<br><span class="small-note">مترادف: ${w[2]}</span><br><span class="small-note">کاربرد: ${w[3]}</span></div>`).join(''):'واژه‌ای پیدا نشد؛ املای آن را بررسی کن یا واژه‌ی دیگری بنویس.'}
+const poemGuides=[
+['ستایش','در هر بیت، نخست واژه‌های کلیدی مربوط به آفرینش و ستایش را مشخص کن.','مفهوم کلی: ستایش خداوند به‌عنوان آفریننده‌ی جان و جهان.','نکته‌ی تحلیلی: به لحن ستایش‌آمیز، واژه‌های هم‌معنا و پیوند میان آفرینش و توانایی آفریدگار توجه کن.'],
+['پیش از اینها','راوی با یادآوری تصویرهای ذهنی گذشته، برداشت خود را از خدا و جهان بیان می‌کند.','مفهوم کلی: تغییر نگاه انسان با رشد تجربه و شناخت.','نکته‌ی تحلیلی: تصویرها و مقایسه‌های شعر را با احساس راوی پیوند بده.'],
+['خوب جهان را ببین! / صورتگر ماهر','در خواندن شعر، تصویرهای طبیعت و نشانه‌های نظم و زیبایی را جداگانه یادداشت کن.','مفهوم کلی: توجه دقیق به جهان و زیبایی‌های آفرینش.','نکته‌ی تحلیلی: تشبیه، جان‌بخشی و واژه‌های مربوط به طبیعت را بررسی کن.'],
+['ارمغان ایران','به واژه‌هایی که هویت، فرهنگ و داشته‌های ارزشمند ایران را نشان می‌دهند توجه کن.','مفهوم کلی: شناخت و ارج نهادن به میراث فرهنگی و هویت ایرانی.','نکته‌ی تحلیلی: پیام متن را با شواهد زبانی و تاریخی همان درس توضیح بده.'],
+['سفر شکفتن','تصویر سفر را در کنار مفهوم رشد و تجربه قرار بده.','مفهوم کلی: رشد انسان در مسیر یادگیری و تجربه‌اندوزی.','نکته‌ی تحلیلی: واژه‌های حرکت و تغییر می‌توانند در ساخت مفهوم بالندگی نقش داشته باشند.'],
+['راه نیک‌بختی','پندها و سفارش‌های متن را به رفتارهای روزمره پیوند بده.','مفهوم کلی: خوشبختی با انتخاب رفتار درست و تلاش به دست می‌آید.','نکته‌ی تحلیلی: فعل‌های امری و واژه‌های ارزشی را بررسی کن.'],
+['آداب نیکان','رفتارهای پسندیده‌ی مطرح‌شده را پیدا کن و دلیل اهمیتشان را بنویس.','مفهوم کلی: ارزش اخلاق و رفتار شایسته در زندگی.','نکته‌ی تحلیلی: مثال‌های رفتاری متن را به پیام اصلی پیوند بده.'],
+['آزادگی','به رفتار شخصیت یا فرد آزاده و ارزش‌هایی که از آن دفاع می‌کند توجه کن.','مفهوم کلی: حفظ عزت، بزرگواری و دوری از خواری.','نکته‌ی تحلیلی: تفاوت آزادگی با رهایی ظاهری را در مفهوم درس بررسی کن.']
+];
+function renderPoem(){let i=+document.getElementById('poemSelect').value;let g=poemGuides[i];document.getElementById('poemContent').innerHTML=`<div class="poem-step"><h4>${g[0]} · گام اول: خواندن دقیق</h4>${g[1]}</div><div class="poem-step"><h4>گام دوم: مفهوم کلی</h4>${g[2]}</div><div class="poem-step"><h4>گام سوم: نکته‌های ادبی و زبانی</h4>${g[3]}</div><div class="poem-step"><h4>تمرین خودسنجی</h4>یک بیت از کتاب را انتخاب کن و معنی ساده، پیام و یک نکته‌ی ادبی آن را در دفترت بنویس.</div>`}
+let gameIndex=0;const gameQs=[['هم‌معنی «آفریننده» چیست؟',['سازنده','بیننده','شنونده'],0,'آفریننده یعنی پدیدآورنده یا سازنده.'],['متضاد «آغاز» کدام است؟',['شروع','پایان','ورود'],1,'آغاز و پایان دو واژه‌ی مخالف‌اند.'],['«ماه خندید» چه آرایه‌ای دارد؟',['تشبیه','تشخیص','تضاد'],1,'خندیدن رفتار انسانی است که به ماه نسبت داده شده است.']];
+function nextGame(){gameIndex=(gameIndex+1)%gameQs.length;let q=gameQs[gameIndex];document.getElementById('gamePrompt').textContent=q[0];document.getElementById('gameOptions').innerHTML=q[1].map((x,i)=>`<button class="option" onclick="answerGame(${i})">${x}</button>`).join('');document.getElementById('gameFeedback').className='feedback';document.getElementById('gameFeedback').innerHTML=''}
+function answerGame(i){let q=gameQs[gameIndex],f=document.getElementById('gameFeedback');f.className='feedback show '+(i===q[2]?'good':'bad');f.innerHTML=(i===q[2]?'آفرین، درست گفتی! ':'پاسخ درست: '+q[1][q[2]]+'؛ ')+q[3]}
+function dailyAnswer(){let f=document.getElementById('dailyFeedback');f.className='feedback show good';f.innerHTML='پاسخ: تشخیص (جان‌بخشی). لبخند زدن رفتار انسان است و به صبح نسبت داده شده است.'}
+function getStore(k,d){try{return JSON.parse(localStorage.getItem(k)||JSON.stringify(d))}catch(e){return d}}
+function saveStore(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}
+function updateProgress(){let a=getStore('vazhinoAttempts',[]),m=getStore('vazhinoMistakes',[]);document.getElementById('attemptCount').textContent=a.length;document.getElementById('averageScore').textContent=(a.length?Math.round(a.reduce((s,x)=>s+x.percent,0)/a.length):0)+'٪';document.getElementById('mistakeCount').textContent=m.length;document.getElementById('mistakeList').innerHTML=m.length?m.slice().reverse().map(x=>`<div class="analysis-item"><b>${x.quiz}: ${x.question}</b><span>پاسخ شما: ${x.yours} | پاسخ درست: ${x.correct}</span><br>${x.explain}</div>`).join(''):'هنوز اشتباهی ثبت نشده؛ بعد از اولین آزمون این بخش به‌روزرسانی می‌شود.'}
+function clearMistakes(){saveStore('vazhinoMistakes',[]);updateProgress()}
+function startCustomQuiz(name,level){startQuiz(level);window.quizCustomName=name;}
+const oldShowResult=showResult;
+showResult=function(){let qs=Q[current],correct=0;qs.forEach((q,i)=>{if(answers[i]===q[2])correct++});let mistakes=getStore('vazhinoMistakes',[]);qs.forEach((q,i)=>{if(answers[i]!==q[2])mistakes.push({quiz:window.quizCustomName||labels[current],question:q[0],yours:q[1][answers[i]],correct:q[1][q[2]],explain:q[3]})});saveStore('vazhinoMistakes',mistakes.slice(-100));let attempts=getStore('vazhinoAttempts',[]);attempts.push({name:window.quizCustomName||labels[current],percent:correct*5,date:new Date().toLocaleDateString('fa-IR')});saveStore('vazhinoAttempts',attempts.slice(-50));window.quizCustomName=null;oldShowResult();updateProgress()};
+function buildLessonTests(){let el=document.getElementById('lessonTests');el.innerHTML=lessons.map((x,i)=>`<button onclick="startCustomQuiz('${x.replace(/'/g,"\\'")}', '${i%3===0?'easy':i%3===1?'mid':'hard'}')">${x}</button>`).join('')}
+const originalShowTab=showTab;showTab=function(id){originalShowTab(id);if(id==='vocab')searchWords();if(id==='poems')renderPoem();if(id==='progress')updateProgress()};
+document.addEventListener('DOMContentLoaded',()=>{buildLessonTests();searchWords();renderPoem();nextGame();updateProgress()});
+
+</script>
+
+<script>
+const lessonInfo=[
+{title:'ستایش: به نام خدایی که جان آفرید',summary:'متن ستایش با سپاس از پروردگار و یادآوری آفرینش جان و جهان، نگاه خواننده را به شناخت آفریدگار و شگفتی‌های خلقت جلب می‌کند.',focus:'لحن نیایشی و ستایش‌آمیز؛ واژه‌های مربوط به آفرینش، توانایی و بخشندگی خداوند.',grammar:'در فعالیت‌های آغازین کتاب، شناخت فعل، مصدر، بن مضارع و زمان فعل مرور می‌شود.',history:'برای این بخش، نام شاعر یا پدیدآورنده را فقط در صورتی ثبت کن که در سرعنوان یا متن رسمی کتاب آمده باشد؛ از حدس زدن خودداری کن.',vocab:[['آفریننده','پدیدآورنده؛ خالق'],['آفرینش','خلقت و پدید آمدن'],['ثنا','ستایش و سپاس'],['توکّل','واگذار کردن کار به خدا و اعتماد به او']],poem:'در هر بیت، ابتدا معنای واژه‌های کلیدی را روشن کن؛ سپس رابطهٔ میان آفرینش و صفات پروردگار را به زبان ساده توضیح بده.'},
+{title:'درس ۱: پیش از اینها',summary:'شعر از نگاه کودکانه و تصویرهای ذهنی راوی دربارهٔ خداوند آغاز می‌شود و مسیر دگرگونی شناخت و نگاه او را نشان می‌دهد.',focus:'تغییر نگاه راوی، تصویرسازی شاعرانه و ارتباط تجربه‌های کودکی با شناخت عمیق‌تر.',grammar:'تمرین کتاب به ساخت واژه و فعل، مصدر، بن مضارع و زمان فعل توجه می‌دهد.',history:'نام شاعر و اطلاعات زندگی او باید با بخش معرفی یا اعلام کتاب تطبیق داده شود؛ از افزودن اطلاعات تأییدنشده پرهیز کن.',vocab:[['پیشین','گذشته و قبل از این'],['تصوّر','برداشت و تصویر ذهنی'],['پناه','جای امن و محل حمایت']],poem:'شعر را بیت‌به‌بیت بخوان؛ در هر بیت مشخص کن راوی چه تصویری از خدا دارد و آیا این تصویر با بیت‌های بعدی تغییر می‌کند.'},
+{title:'درس ۲: خوب جهان را ببین! / صورتگر ماهر',summary:'این درس به دقت در دیدن جهان و زیبایی‌های آفرینش می‌پردازد و خواننده را به مشاهدهٔ جزئیات طبیعت و نظم آن دعوت می‌کند.',focus:'مشاهدهٔ دقیق طبیعت، تصویرهای دیداری و زیبایی‌های آفرینش.',grammar:'کتاب در این بخش «ارکان تشبیه» را آموزش می‌دهد: مشبّه، مشبّه‌به، وجه شبه و ادات تشبیه.',history:'نام شاعر یا پدیدآورنده را از سرعنوان همان شعر در کتاب ثبت کن.',vocab:[['صورتگر','نقاش و نقش‌آفرین'],['ماهر','دارای مهارت'],['نگار','نقش و تصویر']],poem:'در هر بیت، دو سوی تشبیه را پیدا کن و اگر ادات و وجه شبه آشکار است، آن‌ها را نیز جداگانه بنویس.'},
+{title:'درس ۳: ارمغان ایران',summary:'درس دربارهٔ ارزش‌های فرهنگی و تاریخی ایران و میراثی است که از گذشته به نسل امروز رسیده است.',focus:'هویت ایرانی، میراث فرهنگی، زبان و ارزش‌های تاریخی.',grammar:'برای پاسخ دستوری، ساخت جمله و نقش واژه‌ها را از خود عبارت انتخاب‌شده بررسی کن؛ نقش را بدون جمله تعیین نکن.',history:'نام‌های اشخاص، آثار و مکان‌ها را از بخش متن و اعلام کتاب استخراج کن؛ کتاب تصریح می‌کند حفظ فهرست اعلام هدف آزمون نیست.',vocab:[['ارمغان','هدیه و ره‌آورد'],['میراث','آنچه از گذشتگان به جا مانده'],['فرهنگ','شیوه و دستاوردهای زندگی یک جامعه']],poem:'اگر متن شامل شعر یا عبارت ادبی است، معنی هر بیت/عبارت را جداگانه بنویس و پیام آن را به موضوع ایران پیوند بده.'},
+{title:'درس ۴: سفر شکفتن',summary:'سفر در این درس تصویری از رشد، تجربه‌اندوزی و بالندگی انسان است؛ مسیر زندگی با یادگیری و پشتکار معنا پیدا می‌کند.',focus:'رشد و بالندگی، تجربه، امید و عبور از دشواری‌ها.',grammar:'در کتاب، اجزای جمله و نقش فعل، نهاد، مفعول و متمم معرفی و یادآوری می‌شوند.',history:'اطلاعات پدیدآورنده باید مطابق عنوان و معرفی رسمی کتاب درج شود.',vocab:[['شکفتن','باز شدن گل؛ بالیدن و رشد کردن'],['رهسپار','راهی و عازم'],['بالندگی','رشد و پیشرفت']],poem:'تصویر «سفر» را از معنی ظاهری جدا کن و توضیح بده چگونه می‌تواند به مسیر رشد انسان اشاره کند.'},
+{title:'درس ۵: درس آزاد ـ ادبیات بومی (۱)',summary:'این بخش برای معرفی ادبیات، روایت‌ها، آداب و سنت‌های بومی هر منطقه طراحی شده است؛ محتوای نهایی آن می‌تواند با مشارکت دانش‌آموز و دبیر انتخاب شود.',focus:'فرهنگ محلی، روایت‌ها، زبان و گویش، آداب و سنت‌های منطقه.',grammar:'نکته‌های زبانی و دستوری را باید از متن بومی‌ای که در کلاس انتخاب شده استخراج کرد.',history:'تاریخ ادبیات این درس وابسته به اثر یا روایت انتخابی کلاس است و یک پاسخ ثابت برای همهٔ کلاس‌ها ندارد.',vocab:[['بومی','وابسته به یک منطقه'],['آیین','رسم و روش پذیرفته‌شده'],['روایت','بازگویی یک رویداد']],poem:'اگر متن انتخابی شعر محلی است، واژه‌های گویشی را با معنی معیار، سپس مفهوم هر بیت را جداگانه ثبت کن.'},
+{title:'درس ۶: راه نیک‌بختی',summary:'درس با رویکردی اندرزی و اخلاقی، دربارهٔ راه‌های رسیدن به خوشبختی و اهمیت انتخاب رفتار درست سخن می‌گوید.',focus:'پند و اندرز، مسئولیت‌پذیری، رفتار نیک و انتخاب آگاهانه.',grammar:'در بررسی جمله، فعل را محور قرار بده و سپس نهاد، مفعول و متمم را با توجه به نیاز فعل پیدا کن.',history:'در متن آموزشی کتاب به ادبیات اندرزی یا تعلیمی اشاره می‌شود؛ نمونه‌هایی مانند بوستان و گلستان سعدی و مثنوی معنوی مولوی معرفی شده‌اند.',vocab:[['نیک‌بختی','خوشبختی و سعادت'],['اندرز','پند و سفارش'],['سعادت','خوشبختی']],poem:'هر بیت را به زبان ساده بازنویسی کن؛ سپس پند آن را در یک جمله و یک نمونهٔ روزمره توضیح بده.'},
+{title:'درس ۷: آداب نیکان / انسان، فناوری، اخلاق',summary:'این درس به رفتار پسندیده و نسبت اخلاق با زندگی انسان می‌پردازد و در عنوان دوم، توجه به فناوری در کنار مسئولیت اخلاقی را مطرح می‌کند.',focus:'آداب نیکان، اخلاق فردی و اجتماعی، استفادهٔ مسئولانه از فناوری.',grammar:'گروه اسمی و وابسته‌های اسم را با توجه به متن بررسی کن؛ هسته و وابسته‌ها را از هم جدا کن.',history:'نام آثار و شخصیت‌ها را از متن همان بخش بردار و میان اطلاعات متن و دانسته‌های بیرونی تفاوت بگذار.',vocab:[['آداب','روش‌ها و رفتارهای پسندیده'],['اخلاق','صفات و رفتارهای نیک یا ناپسند'],['فناوری','دانش و ابزارهای کاربردی']],poem:'عبارت‌های اخلاقی را به دو بخش «رفتار پیشنهادی» و «دلیل اهمیت آن» تقسیم کن.'},
+{title:'درس ۸: آزادگی',summary:'درس مفهوم آزادگی و حفظ عزت و بزرگواری را بررسی می‌کند؛ آزادگی با رهایی از وابستگی‌های پست و حفظ کرامت پیوند دارد.',focus:'آزادگی، عزت نفس، وارستگی و کرامت انسانی.',grammar:'در پاسخ به پرسش‌های دستوری، جملهٔ کامل را در نظر بگیر و نقش هر واژه را با توجه به فعل مشخص کن.',history:'نام شاعر و اثر را از متن و عنوان رسمی درس بررسی کن.',vocab:[['آزادگی','وارستگی و حفظ بزرگواری'],['عزّت','ارجمندی و سربلندی'],['خواری','پستی و بی‌ارزشی']],poem:'مفهوم هر بیت را جداگانه بنویس و مشخص کن شاعر چه رفتاری را نشانهٔ آزادگی می‌داند.'},
+{title:'درس ۹: نوجوان باهوش / آشپززادهٔ وزیر / گریهٔ امیر',summary:'این درس سه روایت/عنوان داستانی را در بر می‌گیرد. در روایت نوجوان باهوش، هوشیاری و استعداد نوجوان در جریان یک موقعیت آزموده می‌شود؛ بخش‌های دیگر نیز با روایت و شخصیت‌پردازی پیش می‌روند.',focus:'درک روایت، ویژگی شخصیت‌ها، علت و نتیجهٔ رویدادها و شواهد رفتاری.',grammar:'در این بخش، وابسته‌های اسم از جمله صفت بیانی و مضاف‌الیه آموزش داده می‌شوند؛ ترکیب وصفی و اضافی را از هم تشخیص بده.',history:'در روایت‌های کتاب، نام شخصیت‌ها و پدیدآورندگان را از متن همان بخش ثبت کن؛ در این درس نام‌هایی مانند قائم‌مقام فراهانی و امیرکبیر در متن روایی آمده‌اند.',vocab:[['باهوش','دارای هوش و درک خوب'],['مضاف‌الیه','اسم یا ضمیری که به اسم دیگر اضافه می‌شود و آن را توضیح می‌دهد'],['صفت بیانی','وابسته‌ای که ویژگی اسم را بیان می‌کند']],poem:'این درس داستانی است؛ به جای معنی بیت، رویدادها را به ترتیب، ویژگی هر شخصیت و پیام هر روایت را جداگانه بنویس.'},
+{title:'درس ۱۰: قلم سحرآمیز / دو نامه',summary:'این درس دو عنوان متنی را کنار هم قرار می‌دهد و فرصت بررسی نقش نوشتن، ارتباط میان افراد و شیوهٔ بیان در نامه را فراهم می‌کند.',focus:'نثر و روایت، هدف نویسنده، لحن نامه و ارتباط نویسنده با مخاطب.',grammar:'وابسته‌های اسم را در گروه اسمی پیدا کن؛ هسته، صفت و مضاف‌الیه را با دلیل مشخص کن.',history:'تاریخ ادبیات و پدیدآورنده باید بر اساس سرعنوان متن در کتاب وارد شود؛ اگر مشخصات در نسخهٔ کتاب نیامده باشد، آن را «در کتاب ذکر نشده» ثبت کن.',vocab:[['سحرآمیز','دارای ویژگی شگفت‌انگیز'],['نامه','نوشته‌ای برای ارتباط با مخاطب'],['مخاطب','کسی که پیام برای او نوشته شده']],poem:'برای متن‌های نثر، هر بند را با جملهٔ ساده خلاصه کن؛ سپس هدف نامه، لحن و پیام اصلی را مشخص کن.'}
+];
+
+/* تحلیل بیت‌به‌بیت بر اساس شعرهای چاپ ۱۴۰۵؛ برای رعایت حق نشر، متن کامل ابیات بازنشر نشده است. */
+const deepVerseSections={
+0:{title:'ستایش: به نام خدایی که جان آفرید',source:'بوستان، سعدی',verses:[
+['آغاز سخن با نام خداوند و یادآوری آفرینش جان انسان.','تلمیح به مضمون آفرینش؛ مراعات‌نظیرِ جان و آفرینش.',1],
+['خداوند آفریننده و پرورش‌دهنده‌ی جهان معرفی می‌شود.','مراعات‌نظیرِ آفرینش و پروردگاری؛ تکرار معنایی برای تأکید.',1],
+['همه‌ی موجودات از انسان تا جانوران، آفریده‌ی او هستند.','مراعات‌نظیرِ نام موجودات؛ گستردگی و فراگیری معنا.',1],
+['آفرینش و تدبیر جهان به قدرت خدا نسبت داده می‌شود.','اغراق در بیان عظمت آفرینش؛ مراعات‌نظیر.',1],
+['روییدن گیاهان و پدید آمدن آب و آتش، نشانه‌ی قدرت اوست.','مراعات‌نظیرِ عناصر طبیعت؛ تضادِ احتمالی آب و آتش در تقابل تصویری.',1],
+['بزرگان نیز در برابر عظمت آفریدگار فروتنی می‌کنند.','تضادِ بزرگی و فروتنی؛ کنایه از فرمان‌برداری.',1],
+['جهان با لطف و بخشندگی خداوند سامان یافته است.','مراعات‌نظیرِ لطف و بخشش؛ لحن ستایش‌آمیز.',1],
+['آفرینش، جلوه‌ای از قدرت و زیبایی پروردگار است.','تناسب معناییِ قدرت و زیبایی؛ تصویرسازی.',1],
+['همه‌ی موجودات به نوعی نشانه‌ی آفریدگارند.','تلمیح به نشانه‌های آفرینش؛ مراعات‌نظیر.',1],
+['توان انسان در شناخت کامل خداوند محدود است.','اغراق در بیان عظمت خدا؛ تقابلِ دانایی انسان و بی‌کرانگی آفریدگار.',1]
+]},
+1:{title:'پیش از اینها',source:'قیصر امین‌پور',verses:[
+['راوی در کودکی خدا را در قصری دور و باشکوه تصور می‌کرد.','تشبیه و تصویرسازیِ قصر؛ نمادپردازیِ دوری و دست‌نیافتنی بودن.',1],
+['قصر خیالی با مصالح گران‌بها و شکوه ظاهری ساخته شده است.','اغراق؛ مراعات‌نظیرِ طلا و الماس؛ تصویرسازی.',1],
+['خداوند در ذهن کودک مانند پادشاهی بر تخت نشسته بود.','تشبیه؛ نمادِ تخت و پادشاه برای تصور کودکانه از خدا.',1],
+['ستاره‌ها و ماه در خیال راوی همچون دارایی‌های آن قصر بودند.','تشبیه؛ مراعات‌نظیرِ ماه و ستاره؛ اغراق.',1],
+['رعد و برق و طوفان در ذهن کودک، نشانه‌ی خشم و هیبت خدا بود.','تشخیص در نسبت دادن خشم؛ مراعات‌نظیرِ رعد و برق و طوفان.',1],
+['راوی خدا را از جهان و انسان‌ها بسیار دور می‌پنداشت.','تضادِ دور و نزدیک؛ تصویرسازی ذهنی.',1],
+['خداوند در تصور کودک، مهربان و ساده نبود و هیبتی ترسناک داشت.','تضادِ مهربانی و ترس؛ تقابل دو تصویر.',1],
+['کودک هرچه می‌پرسید، پاسخ ثابتی درباره‌ی خدا می‌شنید.','تکرارِ پرسش و پاسخ؛ گفت‌وگو و لحن روایی.',1],
+['پاسخ اطرافیان، خدا را موجودی دور و دست‌نیافتنی نشان می‌داد.','تضادِ حضور و دوری؛ کنایه از ناآگاهی.',1],
+['راوی در دل خود پرسش‌های فراوانی درباره‌ی خدا داشت.','کنایه از کنجکاوی؛ تکرار معناییِ پرسش.',2],
+['او در ذهنش تصویری ترسناک از خدا ساخته بود.','استعاره‌ی تصویری؛ تقابلِ خیال و واقعیت.',2],
+['در مسیر سفر، راوی با خانه‌ای ساده و صمیمی روبه‌رو می‌شود.','تضادِ قصر باشکوه و خانه‌ی ساده؛ نمادپردازی.',2],
+['خانه برخلاف تصور قبلی، گرم و دل‌نشین است.','حس‌آمیزیِ فضای گرم و صمیمی؛ تضاد با تصویر پیشین.',2],
+['راوی درمی‌یابد خدا را نباید فقط در مکانی دور جست‌وجو کرد.','کنایه از شناخت درونی؛ تقابلِ بیرون و درون.',2],
+['خانه‌ی ساده، تصویری تازه از نزدیکی و مهربانی خدا می‌سازد.','نمادِ خانه؛ تضادِ سادگی و شکوه ظاهری.',2],
+['در گفت‌وگو، مفهوم تازه‌ای از خدا برای راوی روشن می‌شود.','گفت‌وگو؛ تقابلِ تصور قدیمی و شناخت تازه.',2],
+['خداوند مهربان و نزدیک معرفی می‌شود، نه ترسناک و دور.','تضادِ مهربانی/ترس و نزدیکی/دوری.',2],
+['راوی درمی‌یابد نشانه‌های خدا در زندگی و جهان پیرامون حضور دارند.','مراعات‌نظیرِ نشانه‌ها و جهان؛ تلمیح به حضور خدا در آفرینش.',2],
+['تصویر ذهنی کودک از خدا دگرگون می‌شود.','استعاره‌ی تغییر تصویر؛ تقابلِ گذشته و اکنون.',2],
+['شناخت تازه، ترس پیشین را به آرامش تبدیل می‌کند.','تضادِ ترس و آرامش؛ کنایه از دگرگونی فکری.',2],
+['راوی به جای دوری، نزدیکی خدا را احساس می‌کند.','تضادِ دوری و نزدیکی؛ تکرار معنایی برای تأکید.',2],
+['مهربانی و سادگی، ویژگی‌های برجسته‌ی تصویر تازه‌اند.','مراعات‌نظیرِ مهربانی و سادگی؛ تقابل با شکوه ظاهری.',2],
+['راوی درمی‌یابد خداوند از انسان آگاه و به او نزدیک است.','تلمیح به مضمون قرآنیِ نزدیکی خدا؛ تقابلِ ناآگاهی و شناخت.',2],
+['نگاه راوی از تصور کودکانه به شناختی عمیق‌تر می‌رسد.','استعاره‌ی مسیر برای تحول فکری؛ تضادِ پیش و اکنون.',2],
+['پایان شعر بر دوستی، پاکی و نزدیکی به خدا تأکید می‌کند.','مراعات‌نظیرِ دوستی و پاکی؛ لحن عاطفی و نیایشی.',2]
+]},2:{title:'صورتگر ماهر',source:'قاآنی شیرازی',verses:[
+['شاعر از دیدن نظم و زیبایی جهان شگفت‌زده است و درباره‌ی آفریننده پرسش می‌کند.','پرسش بلاغی؛ مراعات‌نظیرِ نظم و بهار.',1],
+['زیبایی گل‌ها و نقش‌های طبیعت، ذهن را به اندیشه درباره‌ی آفرینش می‌برد.','تصویرسازی؛ مراعات‌نظیرِ گل و نقش و نگار.',1],
+['شاعر از چگونگی پدید آمدن این همه نقش و تصویر می‌پرسد.','پرسش بلاغی؛ تکرار ساخت پرسشی.',1],
+['زیبایی و تنوع جهان نشانه‌ی هنرمندی آفریننده دانسته می‌شود.','استعاره‌ی صورتگر برای خداوند؛ تشبیه ضمنیِ آفرینش به هنر.',1],
+['در پایان، خداوند به‌عنوان آفریننده‌ی بی‌همتا معرفی می‌شود.','استعاره‌ی صورتگر ماهر؛ اغراق در بیان کمال آفرینش.',1]
+]},
+4:{title:'شوق مهدی (عج)',source:'فیض کاشانی',verses:[
+['گوینده از شادی و شوق دیدار محبوب سخن می‌گوید.','تضاد ضمنیِ دوری و دیدار؛ لحن عاطفی.',2],
+['نام و یاد محبوب، آرامش و امید در دل ایجاد می‌کند.','مراعات‌نظیرِ نام و یاد؛ کنایه از دلبستگی قلبی.',2],
+['غم و اندوه در برابر امید به دیدار کم‌رنگ می‌شود.','تضادِ غم و شادی؛ تقابل معنایی.',2],
+['شاعر سختی‌ها را در مسیر عشق و انتظار پذیرفتنی می‌داند.','استعاره‌ی راه برای مسیر معنوی؛ کنایه از پایداری.',2],
+['پایان شعر بر اشتیاق و وفاداری قلبی تأکید می‌کند.','تکرار معناییِ شوق و وفاداری؛ لحن نیایشی.',2]
+]},6:{title:'راه نیک‌بختی',source:'ایرج میرزا',verses:[
+['شاعر سفارش می‌کند با دیگران خوش‌رفتار و مهربان باشیم.','لحن اندرزی؛ مراعات‌نظیرِ مهربانی و خوش‌رفتاری.',1],
+['از آزار رساندن به دیگران و رفتار ناپسند دوری کنیم.','تضادِ نیکی و آزار؛ کنایه از رعایت حقوق دیگران.',1],
+['با ادب و احترام با پدر و مادر رفتار کنیم.','لحن پندآموز؛ مراعات‌نظیرِ ادب و احترام.',1],
+['خوش‌زبانی و رفتار پسندیده سبب محبوبیت انسان می‌شود.','مراعات‌نظیرِ گفتار و رفتار؛ کنایه از خوش‌نامی.',1],
+['از خودپسندی و غرور دوری کنیم.','تضادِ فروتنی و غرور؛ لحن تعلیمی.',1],
+['در سخن گفتن اندازه نگه داریم و بیهوده‌گویی نکنیم.','کنایه از سنجیده سخن گفتن؛ تضادِ سخن سنجیده و بیهوده.',1],
+['برای رسیدن به موفقیت باید تلاش و کوشش کرد.','مراعات‌نظیرِ کوشش و تلاش؛ استعاره‌ی مسیر برای موفقیت.',1],
+['روزها و فرصت‌های زندگی را بیهوده از دست ندهیم.','تشخیصِ فرصت در معنای ضمنی؛ کنایه از قدرشناسی زمان.',1],
+['دانش و تجربه به رشد و کامیابی انسان کمک می‌کند.','مراعات‌نظیرِ دانش و تجربه؛ لحن اندرزی.',1],
+['شاعر نتیجه می‌گیرد که خوشبختی با رفتار درست و تلاش به دست می‌آید.','جمع‌بندی تعلیمی؛ تکرار معناییِ نیکی و کامیابی.',1]
+]},
+8:{title:'آزادگی',source:'جامی',verses:[
+['آزادگی و عزت، ارزش‌هایی برتر از وابستگی و خواری‌اند.','تضادِ عزت و خواری؛ مراعات‌نظیرِ آزادگی و سربلندی.',1],
+['انسان آزاده در برابر سختی‌ها کرامت خود را حفظ می‌کند.','کنایه از حفظ کرامت؛ تقابلِ آزادگی و بندگی.',1],
+['جوانی و خامی ممکن است سبب غرور و تصمیم نادرست شود.','تضادِ پختگی و خامی؛ کنایه از بی‌تجربگی.',1],
+['شاعر از رفتار فردی که عزت خود را ارزان می‌فروشد انتقاد می‌کند.','استعاره‌ی فروختن عزت؛ کنایه از چشم‌پوشی از کرامت.',1],
+['آزادگی با قناعت و بی‌نیازی پیوند دارد.','مراعات‌نظیرِ قناعت و بی‌نیازی؛ تضادِ نیاز و آزادگی.',1],
+['انسان آزاده برای سود اندک، شأن خود را زیر پا نمی‌گذارد.','کنایه از زیر پا گذاشتن شأن؛ تضادِ سود و کرامت.',1],
+['پیر خارکش با کار و تلاش خود زندگی می‌کند و عزتش را نگه می‌دارد.','نمادپردازیِ خارکش؛ تقابلِ کار شرافتمندانه و وابستگی.',1],
+['جوان از پیر درباره‌ی معنای عزت و آزادگی می‌پرسد.','پرسش؛ گفت‌وگو و تقابل دو دیدگاه.',1],
+['پیر، آزادگی را در حفظ استقلال و شرافت می‌داند.','کنایه از استقلال؛ مراعات‌نظیرِ شرافت و آزادگی.',1],
+['نتیجه‌ی شعر این است که کرامت انسانی با قناعت و سربلندی حفظ می‌شود.','تضادِ عزت و خواری؛ لحن تعلیمی و نتیجه‌گیری.',1]
+]},
+10:{title:'ای وطن',source:'ادیب‌الممالک فراهانی',verses:[
+['شاعر وطن را عزیز و دوست‌داشتنی می‌خواند و احساس دلبستگی خود را بیان می‌کند.','ندا و خطاب؛ تشخیصِ وطن به‌صورت مخاطب.',1],
+['وطن به روشنایی و سرچشمه‌ی زندگی تشبیه می‌شود.','استعاره و تصویرسازیِ نور؛ مراعات‌نظیرِ نور و چشم.',1],
+['ایران سرزمینی با تاریخ و فرهنگ کهن معرفی می‌شود.','مراعات‌نظیرِ تاریخ و فرهنگ؛ لحن میهنی.',1],
+['شاعر از جوانان می‌خواهد برای سربلندی سرزمین خود بکوشند.','ندا؛ لحن حماسی و دعوتی.',1],
+['عزت و نام نیک کشور به تلاش مردم وابسته دانسته می‌شود.','مراعات‌نظیرِ عزت و نام؛ کنایه از سربلندی ملی.',1],
+['پایان شعر بر عشق و وفاداری به وطن تأکید دارد.','تکرار خطاب؛ لحن عاطفی و میهنی.',1]
+]}
+};
+function renderVerseSection(i){const sec=deepVerseSections[i];if(!sec)return `<div class="callout"><b>بررسی متن:</b> متن اصلی این بخش نثر است و بیت منظومِ پیوسته‌ای برای شمارش ندارد. بنابراین به‌جای ساختن بیت، باید جمله‌های متن را جداگانه از نظر معنی، فعل و نقش‌های دستوری بررسی کرد.</div>`;
+return `<h3>تحلیل بیت‌به‌بیت شعر: ${esc(sec.title)}</h3><p class="small-note">پدیدآورنده: ${esc(sec.source)} · شماره‌ها مطابق ترتیب ابیات در کتاب هستند. جایگاه در کتاب: ستایش ص ۱۰؛ درس ۱ صص ۱۲–۱۳؛ صورتگر ماهر ص ۲۰؛ شوق مهدی ص ۴۲؛ راه نیک‌بختی ص ۴۹؛ آزادگی ص ۶۰؛ ای وطن ص ۸۳. متن کامل شعر بازنشر نشده و هر شماره به بیت متناظر در کتاب اشاره دارد.</p><div class="verse-analysis">${sec.verses.map((v,j)=>`<details class="poem-step"><summary><b>بیت ${j+1}</b> <span class="small-note">· ${v[2]} جمله</span></summary><p><b>معنی و مفهوم:</b> ${esc(v[0])}</p><p><b>آرایه‌ها:</b> ${esc(v[1])}</p><p><b>تعداد جمله:</b> ${v[2]} جمله؛ بر اساس فعل‌های صرف‌شده و ساخت نحوی بیت.</p></details>`).join('')}</div><div class="callout"><b>نکته‌ی شمارش:</b> هر مصراع الزاماً یک جمله نیست. در این جدول، جمله بر پایه‌ی فعل و ساخت دستوری شمرده شده است؛ اگر در خوانش کلاسی، یک فعل محذوف یا جمله‌ی وابسته جداگانه در نظر گرفته شود، شمارش را با توضیح دبیر تطبیق بده.</div>`}
+
+function esc(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function buildLessonHub(){const c=document.getElementById('lessonCards');if(!c)return;c.innerHTML=lessonInfo.map((l,i)=>`<article class="card"><span class="level">${i===0?'آغاز کتاب':`بخش ${i}`}</span><h3>${esc(l.title)}</h3><p>${esc(l.summary)}</p><button class="btn secondary" style="margin-top:12px" onclick="openLesson(${i})">مشاهدهٔ درس‌نامه ←</button></article>`).join('')}
+function openLesson(i){const l=lessonInfo[i],d=document.getElementById('lessonDetail');d.classList.remove('hidden');d.innerHTML=`<div class="eyebrow">درس‌نامهٔ کامل · ${i===0?'ستایش':'درس '+i}</div><h2>${esc(l.title)}</h2><h3>۱. معرفی و خلاصهٔ درس</h3><p>${esc(l.summary)}</p><h3>۲. واژه‌های مهم</h3>${l.vocab.map(v=>`<div class="word-entry"><b>${esc(v[0])}</b> — ${esc(v[1])}</div>`).join('')}<h3>۳. معنی و مفهوم متن</h3><p>${esc(l.poem)}</p><h3>۴. تحلیل بیت‌به‌بیت، آرایه‌ها و تعداد جمله‌ها</h3>${renderVerseSection(i)}<h3>۵. نکات دستوری و زبانی</h3><p>${esc(l.grammar)}</p><h3>۶. قلمروهای سه‌گانه</h3><ul><li><b>زبانی:</b> معنی واژه‌ها، املا، ساخت واژه و دستور.</li><li><b>ادبی:</b> تصویرسازی، آرایه‌ها، لحن و ویژگی‌های متن.</li><li><b>فکری:</b> پیام، موضوع و اندیشهٔ اصلی.</li></ul><h3>۷. پرسش‌های تشریحی برای مرور</h3><ol><li>موضوع اصلی این درس چیست؟ با دو شاهد از متن توضیح بده.</li><li>دو واژهٔ مهم درس را انتخاب و معنی آن‌ها را در بافت جمله بنویس.</li><li>یک نکتهٔ زبانی یا ادبی درس را با ذکر شاهد بررسی کن.</li></ol><h3>۸. فلش‌کارت</h3>${l.vocab.map(v=>`<details class="poem-step"><summary><b>${esc(v[0])}</b> — برای دیدن معنی باز کن</summary>${esc(v[1])}</details>`).join('')}<h3>۹. تاریخ ادبیات و اعلام</h3><p>${esc(l.history)}</p><button class="btn" onclick="startLessonQuiz(${i})">آزمون ۲۰ سؤالی این بخش</button> <button class="btn secondary" onclick="window.print()">چاپ درس‌نامه</button>`;d.scrollIntoView({behavior:'smooth',block:'start'})}
+let activeLesson=0;
+function startLessonQuiz(i){activeLesson=i;showTab('tests');startQuiz(i%3===0?'easy':i%3===1?'mid':'hard');window.quizCustomName=lessonInfo[i].title;document.querySelector('#quizArea .quiztop b').textContent=lessonInfo[i].title+' · آزمون مهارتی ۲۰ سؤالی'}
+function startMegaQuiz(){current='mega';index=0;answers=Array(100).fill(null);document.getElementById('quizArea').classList.remove('hidden');renderMegaQuestion();document.getElementById('quizArea').scrollIntoView({behavior:'smooth',block:'start'})}
+function megaBank(){let base=[...Q.easy,...Q.mid,...Q.hard];return Array.from({length:100},(_,i)=>base[i%base.length])}
+function renderMegaQuestion(){let bank=megaBank(),q=bank[index],a=document.getElementById('quizArea');a.innerHTML=`<div class="card"><div class="quiztop"><b>آزمون جامع فارسی هشتم</b><span class="qnum">پرسش ${index+1} از ۱۰۰</span></div><div class="progress"><span style="width:${index}%"></span></div><div class="question">${q[0]}</div><div class="options">${q[1].map((o,i)=>`<button class="option ${answers[index]===i?'selected':''}" onclick="chooseMega(${i})">${['الف','ب','ج','د'][i]}) ${o}</button>`).join('')}</div><div class="quizactions"><button class="btn secondary" onclick="megaMove(-1)" ${index===0?'disabled':''}>قبلی</button><button class="btn" onclick="megaMove(1)" ${answers[index]===null?'disabled':''}>${index===99?'ثبت و دیدن نتیجه':'سؤال بعدی'}</button></div></div>`}
+function chooseMega(i){if(answers[index]!==null)return;answers[index]=i;renderMegaQuestion()}
+function megaMove(n){if(n<0){index--;renderMegaQuestion();return}if(answers[index]===null)return;if(index<99){index++;renderMegaQuestion()}else finishMega()}
+function finishMega(){let bank=megaBank(),correct=0;bank.forEach((q,i)=>{if(q[2]===answers[i])correct++});let pct=correct;document.getElementById('quizArea').innerHTML=`<div class="card result"><div class="eyebrow">گزارش آزمون جامع</div><div class="score">${correct}/۱۰۰</div><h3>${pct}٪ پاسخ صحیح</h3><p>پاسخ‌های نادرست را مرور کن و سپس بخش‌های نیازمند تمرین را دوباره بخوان.</p><button class="btn" onclick="startMegaQuiz()">تکرار آزمون</button></div>`;let attempts=getStore('vazhinoAttempts',[]);attempts.push({percent:pct,quiz:'آزمون جامع ۱۰۰ سؤالی'});saveStore('vazhinoAttempts',attempts);updateProgress()}
+const oldShowTabV=showTab;showTab=function(id){oldShowTabV(id);if(id==='lessons')buildLessonHub()};
+document.addEventListener('DOMContentLoaded',buildLessonHub);
+</script>
+
+</body></html>
